@@ -12,3 +12,5 @@ PR network
 
 
 Whats next define plan, potential backing capital?
+
+Team changes?
