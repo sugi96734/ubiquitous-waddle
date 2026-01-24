@@ -9,3 +9,6 @@ Pick journalists from web 3 media
 Roll out ne holding company
 
 PR network
+
+
+Whats next define plan, potential backing capital?
